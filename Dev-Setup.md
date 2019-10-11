@@ -2,12 +2,32 @@ the Python script pyDelay/simple_dir.py is used to process the raw audio from th
 
 # Setup
 
-These scripts were developed and tested against Python 3.7 on a Windows 10 computer
+These scripts were developed against Python 3.7
+
+## Win 10
 
 * `cd pyDelay`
 * `python -m venv venv`
 * `venv\Scripts\activate.bat`
 * `pip install -r requirements.txt`
+
+## OSX
+
+* `cd pyDelay`
+* `python3 -m venv venv`
+* `source venv/bin/activate`
+* `pip install -r requirements.txt`
+
+### Requirements
+
+`pip install -r requirements.txt` should install everything you need, but for the sake of completeness, dependencies will be listed here
+
+* SoundCard `pip install SoundCard` (v0.3.3)
+* SciPy `pip install scipy` (v1.3.1)
+* Matplotlib `pip install matplotlib==3.0` (v3.0.0)
+* websocket-client `pip install websocket-client` (v0.56.0)
+* pySpacebrew (from https://github.com/spacebrew/pyspacebrew, included in repo)
+* parabolic (from a gist, included in repo)
 
 # Running
 
